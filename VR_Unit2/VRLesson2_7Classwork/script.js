@@ -7,6 +7,7 @@ window.addEventListener("DOMContentLoaded",function() {
 
   //Challenge 4: Create an array of dudes at random locations.
   
+  
   loop();  
 })
 function loop(){

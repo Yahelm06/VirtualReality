@@ -8,6 +8,7 @@ class Dude{
     this.obj = dudeTemplate.cloneNode(true);
     this.obj.setAttribute("position",{x:this.x,y:this.y,z:this.z});
     scene.append(this.obj);
+    
   }
   jump(){
     //Challenge 2: Add the accumulators to modify the y and z variables
